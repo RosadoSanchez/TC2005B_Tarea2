@@ -1,0 +1,36 @@
+body{
+    background-color: white;
+    margin: 0;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.menu{
+    font-family: arial;
+    font-weight: bold;
+    margin: 0;
+
+    background-color: rgb(255, 210, 234);
+    border: 2px solid rgb(227, 109, 172);
+    border-radius: 100px;
+    padding: 10px;
+    /* width: fit-content; */
+    margin: 10px auto;
+    box-shadow: 0 0 15px rgb(200, 186, 188);
+}
+
+.lista{
+    list-style-type: none;
+    flex-direction: row;
+    align-items: center;
+    display: flex;
+    flex-wrap: row wrap;
+    justify-content: space-evenly;
+}
+
+.lista a:hover{
+    color: hotpink;
+}
